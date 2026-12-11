@@ -46,9 +46,12 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1265" height="602" alt="Screenshot 2026-12-11 114830" src="https://github.com/user-attachments/assets/3e15ccc0-83be-4344-83a9-88aa00000f1e" />
+<img width="1261" height="597" alt="Screenshot 2026-12-11 114806" src="https://github.com/user-attachments/assets/d82b33b2-f342-4f86-8338-a04b4a713143" />
+<img width="1267" height="673" alt="Screenshot 2026-12-11 114735" src="https://github.com/user-attachments/assets/2c03b85f-fd72-4de2-8bf4-3cd5f6abf85c" />
 
-### Name:
-### Register Number:
+### Name: Shanmuga shree.G
+### Register Number: 212226230155
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
